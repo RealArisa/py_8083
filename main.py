@@ -61,7 +61,6 @@ def read_item(item_id: int, q: str | None = None, limit: int = 10):
         "limit": type(limit).__name__,
     }}
 
-
 @app.post("/predict", response_model=FlightOutput)
 def predict_flight_price(input_data: FlightInput):
     # Prepare the input data for prediction
